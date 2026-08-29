@@ -2,7 +2,7 @@
 
 A modern, responsive personal developer portfolio featuring a dark ambient cosmic aesthetic, CSS keyframe orbital animations, dynamic multi-category filtering, and serverless contact routing.
 
-🔗 **Live Portfolio:** [https://rvrrithwik28.github.io/portfolio/](https://rvrrithwik28.github.io/portfolio/)  
+🔗 **Live Portfolio:** [(https://rvrrithwik28.github.io/portfolio/)](https://rvr-rithwik-portfolio.netlify.app/)
 
 ---
 
